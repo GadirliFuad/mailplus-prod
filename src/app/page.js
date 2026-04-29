@@ -7,28 +7,26 @@ export default function Home() {
           <div className="flex justify-between items-center h-16">
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center">
-              <h2 className="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-800">
-                MailPlus
-              </h2>
+              <img src="/logo.svg" alt="MailPlus" className="h-9 w-auto" />
             </div>
 
             {/* Center Navigation - Desktop Only */}
             <div className="hidden md:flex items-center gap-10">
-              <a 
-                href="#features" 
-                className="text-gray-700 hover:text-blue-600 font-semibold transition duration-200"
+              <a
+                href="#features"
+                className="text-gray-700 hover:text-[#83df49] font-semibold transition duration-200"
               >
                 Üstünlüklər
               </a>
-              <a 
-                href="#how-it-works" 
-                className="text-gray-700 hover:text-blue-600 font-semibold transition duration-200"
+              <a
+                href="#how-it-works"
+                className="text-gray-700 hover:text-[#83df49] font-semibold transition duration-200"
               >
                 Necə İşləyir?
               </a>
-              <a 
-                href="#contact" 
-                className="text-gray-700 hover:text-blue-600 font-semibold transition duration-200"
+              <a
+                href="#contact"
+                className="text-gray-700 hover:text-[#83df49] font-semibold transition duration-200"
               >
                 Əlaqə
               </a>
@@ -38,13 +36,13 @@ export default function Home() {
             <div className="flex items-center gap-3 sm:gap-4">
               <a
                 href="/admin/login"
-                className="px-4 py-2 text-gray-700 border-2 border-gray-300 rounded-lg hover:bg-gray-50 hover:border-gray-400 font-bold transition duration-200"
+                className="px-4 py-2 text-gray-700 border-2 border-gray-300 rounded-lg hover:bg-gray-50 hover:border-[#83df49] hover:text-[#83df49] font-bold transition duration-200"
               >
                 Giriş
               </a>
               <a
                 href="/admin/login"
-                className="px-6 py-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-lg hover:shadow-lg hover:scale-105 font-bold transition duration-200 transform"
+                className="px-6 py-2 bg-[#83df49] text-gray-900 rounded-lg hover:bg-[#6bc93a] hover:shadow-lg hover:scale-105 font-bold transition duration-200 transform"
               >
                 Pulsuz Başla
               </a>
@@ -60,7 +58,7 @@ export default function Home() {
           <h1 className="text-5xl md:text-7xl font-black text-gray-900 mb-8 leading-tight">
             Müştərilərinizlə Əlaqə Qurmağın
             <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-blue-700 to-blue-800">
+            <span className="text-[#83df49]">
               Ən Ağıllı Yolu
             </span>
           </h1>
@@ -74,19 +72,19 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-20">
             <a
               href="/admin/login"
-              className="px-8 py-4 bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-lg hover:shadow-2xl font-bold text-lg transition duration-300 transform hover:scale-105"
+              className="px-8 py-4 bg-[#83df49] text-gray-900 rounded-lg hover:bg-[#6bc93a] hover:shadow-2xl font-bold text-lg transition duration-300 transform hover:scale-105"
             >
               🚀 Platformaya Qoşul
             </a>
-            <button className="px-8 py-4 border-3 border-gray-400 text-gray-900 rounded-lg hover:bg-gray-50 hover:border-gray-600 font-bold text-lg transition duration-200">
+            <button className="px-8 py-4 border-2 border-gray-400 text-gray-900 rounded-lg hover:bg-gray-50 hover:border-[#83df49] font-bold text-lg transition duration-200">
               ▶ Sistemi İzlə
             </button>
           </div>
 
           {/* Dashboard Mockup */}
           <div className="relative group">
-            <div className="absolute -inset-1 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 rounded-3xl blur-2xl opacity-25 group-hover:opacity-40 transition duration-500"></div>
-            <div className="relative bg-gradient-to-br from-gray-50 via-blue-50 to-purple-50 rounded-3xl h-96 md:h-[500px] flex items-center justify-center shadow-2xl border-2 border-gray-200 overflow-hidden">
+            <div className="absolute -inset-1 bg-gradient-to-r from-[#83df49] via-[#6bc93a] to-[#4fa829] rounded-3xl blur-2xl opacity-25 group-hover:opacity-40 transition duration-500"></div>
+            <div className="relative bg-gradient-to-br from-gray-50 via-[#f0fbe5] to-gray-50 rounded-3xl h-96 md:h-[500px] flex items-center justify-center shadow-2xl border-2 border-gray-200 overflow-hidden">
               <div className="text-center">
                 <div className="text-7xl mb-6 animate-bounce">📊</div>
                 <p className="text-xl font-bold text-gray-800">Dashboard Mockup</p>
@@ -131,7 +129,7 @@ export default function Home() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Feature 1 */}
-          <div className="group relative p-10 bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 border-2 border-blue-200">
+          <div className="group relative p-10 bg-gradient-to-br from-[#f0fbe5] to-[#d4f5a7] rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 border-2 border-[#83df49]/40">
             <div className="text-7xl mb-6 group-hover:scale-125 transition duration-300">⚡</div>
             <h3 className="text-3xl font-bold text-gray-900 mb-4">Sürətli Göndərim</h3>
             <p className="text-gray-700 text-lg leading-relaxed">
@@ -140,7 +138,7 @@ export default function Home() {
           </div>
 
           {/* Feature 2 */}
-          <div className="group relative p-10 bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 border-2 border-purple-200">
+          <div className="group relative p-10 bg-gradient-to-br from-[#f0fbe5] to-[#d4f5a7] rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 border-2 border-[#83df49]/40">
             <div className="text-7xl mb-6 group-hover:scale-125 transition duration-300">👥</div>
             <h3 className="text-3xl font-bold text-gray-900 mb-4">Komanda İdarəetməsi</h3>
             <p className="text-gray-700 text-lg leading-relaxed">
@@ -149,7 +147,7 @@ export default function Home() {
           </div>
 
           {/* Feature 3 */}
-          <div className="group relative p-10 bg-gradient-to-br from-green-50 to-green-100 rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 border-2 border-green-200">
+          <div className="group relative p-10 bg-gradient-to-br from-[#f0fbe5] to-[#d4f5a7] rounded-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-2 border-2 border-[#83df49]/40">
             <div className="text-7xl mb-6 group-hover:scale-125 transition duration-300">📊</div>
             <h3 className="text-3xl font-bold text-gray-900 mb-4">Şəffaf Statistika</h3>
             <p className="text-gray-700 text-lg leading-relaxed">
@@ -166,7 +164,7 @@ export default function Home() {
         <div className="flex flex-col md:flex-row items-stretch justify-between gap-8">
           {/* Step 1 */}
           <div className="flex-1 text-center group">
-            <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-blue-700 text-white rounded-full flex items-center justify-center text-5xl font-black mx-auto mb-8 shadow-lg group-hover:shadow-2xl transition duration-300 transform group-hover:scale-110">
+            <div className="w-24 h-24 bg-[#83df49] text-gray-900 rounded-full flex items-center justify-center text-5xl font-black mx-auto mb-8 shadow-lg group-hover:shadow-2xl transition duration-300 transform group-hover:scale-110">
               1
             </div>
             <h3 className="text-3xl font-bold text-gray-900 mb-4">Qeydiyyat</h3>
@@ -179,7 +177,7 @@ export default function Home() {
 
           {/* Step 2 */}
           <div className="flex-1 text-center group">
-            <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-blue-700 text-white rounded-full flex items-center justify-center text-5xl font-black mx-auto mb-8 shadow-lg group-hover:shadow-2xl transition duration-300 transform group-hover:scale-110">
+            <div className="w-24 h-24 bg-[#83df49] text-gray-900 rounded-full flex items-center justify-center text-5xl font-black mx-auto mb-8 shadow-lg group-hover:shadow-2xl transition duration-300 transform group-hover:scale-110">
               2
             </div>
             <h3 className="text-3xl font-bold text-gray-900 mb-4">Baza</h3>
@@ -192,7 +190,7 @@ export default function Home() {
 
           {/* Step 3 */}
           <div className="flex-1 text-center group">
-            <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-blue-700 text-white rounded-full flex items-center justify-center text-5xl font-black mx-auto mb-8 shadow-lg group-hover:shadow-2xl transition duration-300 transform group-hover:scale-110">
+            <div className="w-24 h-24 bg-[#83df49] text-gray-900 rounded-full flex items-center justify-center text-5xl font-black mx-auto mb-8 shadow-lg group-hover:shadow-2xl transition duration-300 transform group-hover:scale-110">
               3
             </div>
             <h3 className="text-3xl font-bold text-gray-900 mb-4">Uçuş</h3>
@@ -214,7 +212,7 @@ export default function Home() {
           </p>
           <a
             href="/admin/login"
-            className="inline-block px-10 py-5 bg-white text-gray-900 rounded-xl hover:bg-gray-100 hover:shadow-2xl font-bold text-lg transition duration-300 transform hover:scale-110"
+            className="inline-block px-10 py-5 bg-[#83df49] text-gray-900 rounded-xl hover:bg-[#6bc93a] hover:shadow-2xl font-bold text-lg transition duration-300 transform hover:scale-110"
           >
             ✨ İndi Platformaya Qoşul
           </a>
@@ -222,14 +220,12 @@ export default function Home() {
       </section>
 
       {/* ===== FOOTER ===== */}
-      <footer className="bg-gradient-to-b from-gray-50 to-gray-100 border-t-2 border-gray-200 py-16 px-4 sm:px-6 lg:px-8">
+      <footer id="contact" className="bg-gradient-to-b from-gray-50 to-gray-100 border-t-2 border-gray-200 py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
             {/* Brand */}
             <div>
-              <h3 className="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-800 mb-4">
-                MailPlus
-              </h3>
+              <img src="/logo.svg" alt="MailPlus" className="h-9 w-auto mb-4" />
               <p className="text-gray-700 font-semibold text-lg">
                 Modern e-poçt marketing platforması
               </p>
@@ -240,17 +236,17 @@ export default function Home() {
               <h4 className="font-bold text-gray-900 mb-6 text-lg">Bağlantılar</h4>
               <ul className="space-y-3">
                 <li>
-                  <a href="#features" className="text-gray-700 hover:text-blue-600 font-semibold transition duration-200">
+                  <a href="#features" className="text-gray-700 hover:text-[#83df49] font-semibold transition duration-200">
                     Üstünlüklər
                   </a>
                 </li>
                 <li>
-                  <a href="#how-it-works" className="text-gray-700 hover:text-blue-600 font-semibold transition duration-200">
+                  <a href="#how-it-works" className="text-gray-700 hover:text-[#83df49] font-semibold transition duration-200">
                     Necə İşləyir?
                   </a>
                 </li>
                 <li>
-                  <a href="#contact" className="text-gray-700 hover:text-blue-600 font-semibold transition duration-200">
+                  <a href="#contact" className="text-gray-700 hover:text-[#83df49] font-semibold transition duration-200">
                     Əlaqə
                   </a>
                 </li>
