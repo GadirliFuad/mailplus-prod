@@ -62,13 +62,15 @@ export default function SettingsPage() {
           }))
 
           // Fetch company data
-          const { data: companyDataFetched } = profileData.company_id
-            ? await supabase
-                .from('companies')
-                .select('id, name, sender_prefix, reply_to_email')
-                .eq('id', profileData.company_id)
-                .single()
-            : { data: null }
+          let companyDataFetched = null
+          if (profileData.company_id) {
+            const { data } = await supabase
+              .from('companies')
+              .select('id, name, sender_prefix, reply_to_email')
+              .eq('id', profileData.company_id)
+              .single()
+            companyDataFetched = data
+          }
 
           if (companyDataFetched) {
             setCompanyData({
