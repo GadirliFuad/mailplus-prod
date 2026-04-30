@@ -35,13 +35,13 @@ export default function Home() {
             {/* Right Side Buttons */}
             <div className="flex items-center gap-3 sm:gap-4">
               <a
-                href="/admin/login"
+                href="/login"
                 className="px-4 py-2 text-gray-700 border-2 border-gray-300 rounded-lg hover:bg-gray-50 hover:border-[#83df49] hover:text-[#83df49] font-bold transition duration-200"
               >
                 Giriş
               </a>
               <a
-                href="/admin/login"
+                href="/login"
                 className="px-6 py-2 bg-[#83df49] text-gray-900 rounded-lg hover:bg-[#6bc93a] hover:shadow-lg hover:scale-105 font-bold transition duration-200 transform"
               >
                 Pulsuz Başla
@@ -71,7 +71,7 @@ export default function Home() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-20">
             <a
-              href="/admin/login"
+              href="/login"
               className="px-8 py-4 bg-[#83df49] text-gray-900 rounded-lg hover:bg-[#6bc93a] hover:shadow-2xl font-bold text-lg transition duration-300 transform hover:scale-105"
             >
               🚀 Platformaya Qoşul
