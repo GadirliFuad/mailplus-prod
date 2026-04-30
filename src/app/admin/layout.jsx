@@ -13,7 +13,7 @@ export default function AdminLayout({ children }) {
   const [authorized, setAuthorized] = useState(false)
 
   // If this is the login page, render children directly without any checks
-  if (pathname === '/admin/login') {
+  if (pathname === '/login') {
     return children
   }
 
