@@ -62,11 +62,13 @@ export default function SettingsPage() {
           }))
 
           // Fetch company data
-          const { data: companyDataFetched } = await supabase
-            .from('companies')
-            .select('id, name, sender_prefix, reply_to_email')
-            .eq('id', profileData.company_id)
-            .single()
+          const { data: companyDataFetched } = profileData.company_id
+            ? await supabase
+                .from('companies')
+                .select('id, name, sender_prefix, reply_to_email')
+                .eq('id', profileData.company_id)
+                .single()
+            : { data: null }
 
           if (companyDataFetched) {
             setCompanyData({
@@ -145,16 +147,41 @@ export default function SettingsPage() {
 
     setSubmitLoading(true)
     try {
-      const { error } = await supabase
-        .from('companies')
-        .update({
-          name: companyData.companyName,
-          sender_prefix: companyData.senderPrefix,
-          reply_to_email: companyData.replyToEmail,
-        })
-        .eq('id', companyId)
+      if (!companyId) {
+        // Şirkət yoxdur — yeni şirkət yarat və profili bağla
+        const { data: newCompany, error: createError } = await supabase
+          .from('companies')
+          .insert({
+            name: companyData.companyName,
+            sender_prefix: companyData.senderPrefix,
+            reply_to_email: companyData.replyToEmail,
+          })
+          .select('id')
+          .single()
 
-      if (error) throw new Error(error.message)
+        if (createError) throw new Error(createError.message)
+
+        const { error: profileError } = await supabase
+          .from('profiles')
+          .update({ company_id: newCompany.id })
+          .eq('user_id', userId)
+
+        if (profileError) throw new Error(profileError.message)
+
+        setCompanyId(newCompany.id)
+      } else {
+        // Mövcud şirkəti yenilə
+        const { error } = await supabase
+          .from('companies')
+          .update({
+            name: companyData.companyName,
+            sender_prefix: companyData.senderPrefix,
+            reply_to_email: companyData.replyToEmail,
+          })
+          .eq('id', companyId)
+
+        if (error) throw new Error(error.message)
+      }
 
       setMessage({ type: 'success', text: 'Şirkət məlumatları uğurla yeniləndi!' })
       setTimeout(() => setMessage({ type: '', text: '' }), 3000)
